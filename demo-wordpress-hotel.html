@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SereneStay Hotel — Boutique Luxury by the Coast</title>
+<meta name="description" content="SereneStay Hotel — a boutique luxury hotel with elegant rooms, fine dining and a spa, by the coast.">
+<meta property="og:title" content="SereneStay Hotel — Boutique Luxury by the Coast">
+<meta property="og:description" content="SereneStay Hotel — a boutique luxury hotel with elegant rooms, fine dining and a spa, by the coast.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://picsum.photos/seed/hotel-og/1200/630">
+<style>
+:root{--teal:#0f766e;--teal2:#115e59;--cream:#faf7f0;--cream2:#f3ede0;--gold:#b45309;--ink:#292524;--muted:#78716c;--white:#fff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--cream);line-height:1.65}
+h1,h2,h3{font-weight:500}
+.sans{font-family:'Segoe UI',Arial,sans-serif}
+.demo-badge{position:fixed;top:12px;right:12px;z-index:100;background:#b45309;color:#fff;font-family:Arial,sans-serif;font-size:12px;font-weight:700;letter-spacing:.08em;padding:7px 12px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.demo-note{background:#fffbeb;border-bottom:1px solid #f59e0b;color:#92400e;text-align:center;font-family:Arial,sans-serif;font-size:13px;padding:8px 16px}
+header{background:var(--white);padding:18px 0;position:sticky;top:0;z-index:50;box-shadow:0 1px 10px rgba(0,0,0,.06)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.nav{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.nav nav a{margin-left:12px;margin-right:12px}
+.logo{font-size:28px;letter-spacing:.14em;color:var(--teal2)}
+.logo small{display:block;font-family:Arial,sans-serif;font-size:10px;letter-spacing:.42em;color:var(--gold);text-transform:uppercase}
+nav a{color:var(--ink);text-decoration:none;font-family:Arial,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-left:24px}
+nav a:hover{color:var(--teal)}
+.btn{display:inline-block;background:var(--teal);color:#fff;font-family:Arial,sans-serif;font-weight:600;text-decoration:none;padding:13px 30px;border:none;cursor:pointer;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.btn:hover{background:var(--teal2)}
+.btn.gold{background:var(--gold)}
+.hero{background:linear-gradient(rgba(17,94,89,.82),rgba(15,118,110,.72)),url("https://picsum.photos/seed/hotel-hero/1600/800") center/cover,linear-gradient(160deg,#134e4a 0%,#0f766e 55%,#14b8a6 100%);color:#fff;padding:96px 0 84px;text-align:center}
+.hero .eyebrow{font-family:Arial,sans-serif;letter-spacing:.4em;text-transform:uppercase;font-size:12px;color:#ccfbf1}
+.hero h1{font-size:56px;margin:16px 0 12px;font-style:italic}
+.hero p{font-size:18px;color:#e6fffa;max-width:600px;margin:0 auto 30px}
+.booking-bar{background:#fff;color:var(--ink);border-radius:12px;max-width:920px;margin:36px auto 0;padding:22px;display:grid;grid-template-columns:repeat(4,1fr) 150px;gap:14px;box-shadow:0 16px 40px rgba(0,0,0,.25);text-align:left}
+.booking-bar label{font-family:Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:5px}
+.booking-bar input,.booking-bar select{width:100%;padding:10px;border:1px solid #d6d3d1;font-family:Arial,sans-serif;font-size:14px;background:#fff}
+.booking-bar .btn{width:100%;padding:12px 10px}
+section{padding:72px 0}
+.center{text-align:center}
+section h2{font-size:38px;color:var(--teal2)}
+.rule{width:60px;height:2px;background:var(--gold);margin:14px auto 10px}
+.sub{color:var(--muted);max-width:620px;margin:0 auto 36px}
+.filters{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:30px}
+.filter{padding:10px 24px;border:1px solid var(--teal);background:transparent;color:var(--teal);cursor:pointer;font-family:Arial,sans-serif;font-weight:600;font-size:13px;letter-spacing:.05em;text-transform:uppercase;border-radius:999px}
+.filter.active{background:var(--teal);color:#fff}
+.rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.room{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.07)}
+.room .thumb{height:200px;position:relative;display:flex;align-items:flex-end;padding:16px;background-size:cover!important;background-position:center}
+.room .thumb span{background:rgba(15,118,110,.92);color:#fff;font-family:Arial,sans-serif;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px}
+.r1{background:linear-gradient(135deg,#0f766e,#5eead4)}
+.r2{background:linear-gradient(135deg,#b45309,#fbbf24)}
+.r3{background:linear-gradient(135deg,#115e59,#99f6e4)}
+.r4{background:linear-gradient(135deg,#78350f,#fde68a)}
+.r5{background:linear-gradient(135deg,#134e4a,#2dd4bf)}
+.r6{background:linear-gradient(135deg,#92400e,#fcd34d)}
+.room .body{padding:24px}
+.room h3{font-size:22px;color:var(--teal2)}
+.room p{color:var(--muted);font-size:15px;margin:8px 0 14px}
+.price{font-family:Arial,sans-serif;font-size:22px;color:var(--gold);font-weight:700}
+.price small{font-size:13px;color:var(--muted);font-weight:400}
+.amen{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.amen div{background:#fff;border-radius:10px;padding:26px 20px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.amen svg{margin-bottom:10px}
+.amen h4{font-family:Arial,sans-serif;font-size:15px;color:var(--teal2)}
+.amen p{color:var(--muted);font-size:13px;margin-top:6px}
+.testi-wrap{max-width:720px;margin:0 auto;text-align:center}
+.testi-wrap blockquote{font-size:24px;font-style:italic;color:var(--teal2);line-height:1.5}
+.testi-wrap .who{font-family:Arial,sans-serif;color:var(--gold);font-weight:700;margin-top:16px;letter-spacing:.05em}
+.dots{margin-top:22px}
+.dot{width:11px;height:11px;border-radius:50%;border:1px solid var(--teal);background:transparent;cursor:pointer;margin:0 4px}
+.dot.active{background:var(--teal)}
+.form-card{max-width:680px;margin:0 auto;background:#fff;border-radius:14px;padding:36px;box-shadow:0 8px 30px rgba(0,0,0,.08)}
+.form-card label{font-family:Arial,sans-serif;font-weight:700;font-size:13px;display:block;margin:16px 0 6px}
+.form-card input,.form-card select,.form-card textarea{width:100%;padding:12px;border:1px solid #d6d3d1;font-family:Arial,sans-serif;font-size:15px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.summary{background:#f0fdfa;border:1px solid #99f6e4;border-radius:8px;padding:16px;font-family:Arial,sans-serif;font-size:14px;margin-top:18px}
+.success{display:none;background:#dcfce7;border:1px solid #22c55e;color:#166534;padding:14px;border-radius:8px;font-family:Arial,sans-serif;margin-top:16px}
+footer{background:var(--teal2);color:#ccfbf1;padding:40px 0;font-family:Arial,sans-serif;font-size:14px}
+footer b{color:#fff}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;text-align:left}
+.svc{background:#fff;border-radius:12px;padding:28px;box-shadow:0 4px 18px rgba(0,0,0,.07);border-top:4px solid var(--teal)}
+.svc h3{font-size:21px;color:var(--teal2);margin-bottom:8px}
+.svc p{color:var(--muted);font-size:15px}
+.video-sec{max-width:860px;margin:0 auto;text-align:center}
+.video-sec video{width:100%;border-radius:14px;box-shadow:0 16px 40px rgba(0,0,0,.15);display:block}
+.video-sec p{color:var(--muted);margin-top:14px}
+.news-box{background:#fff;border-radius:12px;padding:28px;max-width:640px;margin:0 auto 28px;box-shadow:0 4px 18px rgba(0,0,0,.08)}
+.news-box h3{color:var(--teal2);font-size:24px;margin-bottom:8px}
+.news-box p{color:var(--muted);font-size:15px;margin-bottom:16px}
+.news-form{display:flex;gap:10px;flex-wrap:wrap}
+.news-form input{flex:1;min-width:220px;padding:12px;border:1px solid #d6d3d1;font-family:Arial,sans-serif;font-size:15px}
+.news-form .btn{padding:12px 26px}
+.foot-links{text-align:center;margin-top:8px}
+.foot-links a{color:#5eead4;text-decoration:none;margin:0 10px;font-size:14px}
+.wa-float{position:fixed;bottom:22px;right:22px;z-index:200;width:60px;height:60px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.3);transition:transform .2s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+@media(max-width:860px){.hero h1{font-size:38px}.booking-bar{grid-template-columns:1fr 1fr}.rooms,.amen,.services-grid{grid-template-columns:1fr}.two{grid-template-columns:1fr}nav a{margin-left:12px}}
+
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.post{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.07);text-align:left}
+.post img{width:100%;height:180px;object-fit:cover;display:block}
+.post .body{padding:22px}
+.post .date{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#0f766e;font-weight:700}
+.post h3{font-size:20px;margin:8px 0}
+.post p{color:#78716c;font-size:15px}
+.post details{margin-top:12px;font-size:15px;color:#78716c}
+.post summary{cursor:pointer;font-weight:700;color:#0f766e}
+.incl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;text-align:left}
+.incl{background:#fff;border-radius:12px;padding:20px;box-shadow:0 4px 14px rgba(0,0,0,.06);border-top:3px solid #0f766e}
+.incl h3{font-size:17px;margin-bottom:6px}
+.incl h3::before{content:"✓ ";color:#0f766e}
+.incl p{color:#78716c;font-size:14px}
+.share-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:22px 0 6px}
+.share-btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;color:#fff!important;text-decoration:none;font-weight:700;font-size:14px;font-family:'Segoe UI',Arial,sans-serif}
+.share-fb{background:#1877F2}.share-x{background:#111}.share-wa{background:#25D366}.share-ig{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}
+.map-wrap{margin-top:28px}
+.map-wrap iframe{width:100%;height:320px;border:0;border-radius:12px;display:block}
+.news-strip{max-width:1100px;margin:0 auto 40px;padding:36px 20px;background:linear-gradient(160deg,#134e4a,#0f766e);border-radius:14px;text-align:center;color:#fff}
+.news-strip h3{font-size:26px;margin-bottom:8px}
+.news-strip p{opacity:.92;margin-bottom:18px}
+.news-strip form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.news-strip input{padding:12px 16px;border:0;border-radius:999px;min-width:260px;font-size:15px;font-family:inherit}
+.news-strip button{background:#b45309;color:#b45309TXT;border:0;border-radius:999px;padding:12px 28px;font-weight:700;cursor:pointer;font-size:15px;font-family:inherit}
+.news-ok{display:none;margin-top:14px;font-weight:700;background:rgba(255,255,255,.18);border-radius:10px;padding:12px}
+.shop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.shop-item{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.07);text-align:left}
+.shop-item img{width:100%;height:170px;object-fit:cover;display:block}
+.shop-item .body{padding:20px}
+.shop-item h3{font-size:20px;margin-bottom:6px}
+.shop-item p{color:#78716c;font-size:15px}
+.shop-item .price{font-size:20px;font-weight:700;color:#0f766e;margin:8px 0 12px}
+.cart-bar{margin-top:24px;background:#fff;border:2px dashed #0f766e;border-radius:12px;padding:18px;text-align:center;font-size:16px}
+</style>
+</head>
+<body>
+<div class="demo-badge">DEMO WEBSITE</div>
+<div class="demo-note">This is a demo website built by Ruffy Web Studio to show what your business website could look like.</div>
+<header><div class="wrap nav"><div class="logo">SereneStay<small>Boutique Hotel</small></div><nav><a href="#rooms">Rooms</a><a href="#amenities">Amenities</a><a href="#reviews">Reviews</a><a href="#book">Book Now</a></nav></div></header>
+
+<section class="hero"><div class="wrap"><p class="eyebrow">Boutique Luxury &nbsp;·&nbsp; By The Coast</p><h1>Stay Somewhere Serene</h1><p>Thirty-two elegant rooms, a rooftop spa and candlelit dining — a quiet escape, minutes from the sea.</p><a class="btn gold" href="#book">Book Your Stay</a>
+<form class="booking-bar sans" onsubmit="return quickBook(event)">
+<div><label for="qIn">Check-in</label><input type="date" id="qIn" required></div>
+<div><label for="qOut">Check-out</label><input type="date" id="qOut" required></div>
+<div><label for="qGuests">Guests</label><select id="qGuests"><option>1 Guest</option><option selected>2 Guests</option><option>3 Guests</option><option>4 Guests</option></select></div>
+<div><label for="qRoom">Room type</label><select id="qRoom"><option>Deluxe Room</option><option>Sea View Suite</option><option>Family Suite</option></select></div>
+<button class="btn" type="submit">Check Availability</button>
+</form><p id="quickMsg" class="sans" style="margin-top:14px;font-size:14px;color:#ccfbf1"></p>
+</div></section>
+
+<section id="rooms"><div class="wrap center"><h2>Rooms &amp; Suites</h2><div class="rule"></div><p class="sub">Every room includes breakfast, fast Wi-Fi and access to the spa. Filter by the stay that suits you.</p></div>
+<div class="wrap"><div class="filters"><button class="filter active" onclick="filterRooms('all',event)">All Rooms</button><button class="filter" onclick="filterRooms('standard',event)">Standard</button><button class="filter" onclick="filterRooms('suite',event)">Suites</button><button class="filter" onclick="filterRooms('family',event)">Family</button></div>
+<div class="rooms" id="roomGrid">
+<div class="room" data-cat="standard"><div class="thumb" style="background:url('https://picsum.photos/seed/hotel-1/800/600') center/cover,linear-gradient(135deg,#0f766e,#5eead4)"><span>Most Popular</span></div><div class="body"><h3>Deluxe Room</h3><p>King bed, garden view, rainfall shower and a quiet reading corner.</p><p class="price">$120 <small>/ night</small></p></div></div>
+<div class="room" data-cat="suite"><div class="thumb" style="background:url('https://picsum.photos/seed/hotel-2/800/600') center/cover,linear-gradient(135deg,#b45309,#fbbf24)"><span>Sea View</span></div><div class="body"><h3>Sea View Suite</h3><p>Private balcony over the water, lounge area and spa bath.</p><p class="price">$220 <small>/ night</small></p></div></div>
+<div class="room" data-cat="family"><div class="thumb" style="background:url('https://picsum.photos/seed/hotel-3/800/600') center/cover,linear-gradient(135deg,#115e59,#99f6e4)"><span>Sleeps 4</span></div><div class="body"><h3>Family Suite</h3><p>Two bedrooms, kitchenette and a play area for the children.</p><p class="price">$190 <small>/ night</small></p></div></div>
+<div class="room" data-cat="standard"><div class="thumb" style="background:url('https://picsum.photos/seed/hotel-4/800/600') center/cover,linear-gradient(135deg,#78350f,#fde68a)"><span>Cozy</span></div><div class="body"><h3>Classic Room</h3><p>Queen bed, courtyard view — perfect for a short stay.</p><p class="price">$95 <small>/ night</small></p></div></div>
+<div class="room" data-cat="suite"><div class="thumb" style="background:url('https://picsum.photos/seed/hotel-5/800/600') center/cover,linear-gradient(135deg,#134e4a,#2dd4bf)"><span>Luxury</span></div><div class="body"><h3>Presidential Suite</h3><p>Top floor, panoramic views, private dining and butler service.</p><p class="price">$380 <small>/ night</small></p></div></div>
+<div class="room" data-cat="family"><div class="thumb" style="background:url('https://picsum.photos/seed/hotel-6/800/600') center/cover,linear-gradient(135deg,#92400e,#fcd34d)"><span>Sleeps 5</span></div><div class="body"><h3>Garden Family Room</h3><p>Ground-floor room opening onto the garden, sleeps five.</p><p class="price">$160 <small>/ night</small></p></div></div>
+</div></div></section>
+
+<section id="amenities" style="background:#fff"><div class="wrap center"><h2>Amenities</h2><div class="rule"></div><p class="sub">Everything is included in your stay — no hidden extras.</p></div>
+<div class="wrap amen">
+<div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="1.8"><path d="M4 17h16M6 17v-6a6 6 0 0 1 12 0v6M3 21h18"/></svg><h4>Rooftop Spa</h4><p>Massage, sauna and a heated pool with a sea view.</p></div>
+<div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="1.8"><path d="M4 19h16M5 19V8l7-5 7 5v11M9 19v-5h6v5"/></svg><h4>Fine Dining</h4><p>The Terrace Restaurant — local seafood and seasonal menus.</p></div>
+<div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg><h4>24-Hour Reception</h4><p>Concierge, late check-in and help with tours, any hour.</p></div>
+<div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="1.8"><path d="M5 12a7 7 0 0 1 14 0M8 12a4 4 0 0 1 8 0M12 12v7"/></svg><h4>Free Wi-Fi</h4><p>Fast Wi-Fi in every room and throughout the hotel.</p></div>
+</div></section>
+
+<section id="services"><div class="wrap center"><h2>Our Services</h2><div class="rule"></div><p class="sub">More than a room — everything you need for a perfect stay, arranged by our team.</p></div>
+<div class="wrap"><div class="services-grid">
+<div class="svc"><h3>Spa &amp; Wellness</h3><p>Massage, sauna and a heated rooftop pool with a sea view — book a treatment any day.</p></div>
+<div class="svc"><h3>Fine Dining</h3><p>The Terrace Restaurant serves local seafood and seasonal menus, breakfast to dinner.</p></div>
+<div class="svc"><h3>Airport Transfers</h3><p>We collect you from the airport and bring you back — just tell us your flight time.</p></div>
+<div class="svc"><h3>Events &amp; Weddings</h3><p>Our garden terrace and ballroom host weddings, birthdays and meetings for up to 200 guests.</p></div>
+<div class="svc"><h3>Concierge &amp; Tours</h3><p>Boat trips, coastal walks and local sights — our concierge plans your whole day.</p></div>
+<div class="svc"><h3>Room Service &amp; Housekeeping</h3><p>Daily housekeeping, laundry and 24-hour room service, so you never lift a finger.</p></div>
+</div></div></section>
+
+
+<section id="extras"><div class="wrap center"><h2>Add Extras To Your Stay</h2><div class="rule"></div><p class="sub">Tap "Add" to include an extra in your booking — the total updates instantly. A working demo of the e-commerce your own website can have.</p></div>
+<div class="wrap"><div class="shop-grid">
+    <div class="shop-item"><img src="https://picsum.photos/seed/hotel-extra-1/800/600" alt="Breakfast for two at the hotel" loading="lazy"><div class="body"><h3>Breakfast For Two</h3><p>Full breakfast in The Terrace Restaurant, per night.</p><p class="price">$25</p><button class="btn" onclick="addToCart(25,this)">Add to Stay</button></div></div>
+    <div class="shop-item"><img src="https://picsum.photos/seed/hotel-extra-2/800/600" alt="Spa session at the hotel" loading="lazy"><div class="body"><h3>Spa Session (60 min)</h3><p>A full-body massage in our rooftop spa.</p><p class="price">$60</p><button class="btn" onclick="addToCart(60,this)">Add to Stay</button></div></div>
+    <div class="shop-item"><img src="https://picsum.photos/seed/hotel-extra-3/800/600" alt="Late check-out at the hotel" loading="lazy"><div class="body"><h3>Late Check-Out</h3><p>Keep your room until 2 PM instead of 11 AM.</p><p class="price">$20</p><button class="btn" onclick="addToCart(20,this)">Add to Stay</button></div></div>
+  </div>
+  <div class="cart-bar">Your extras: <b id="cartCount">0</b> item(s) &nbsp;·&nbsp; Total: <b id="cartTotal">$0</b> &nbsp;·&nbsp; Checkout is a demo — no payment is taken.</div>
+</div></section>
+
+<section id="film"><div class="wrap"><div class="video-sec"><h2>Take A Tour Of SereneStay</h2><div class="rule"></div><p class="sub">Press play for a look around a luxury coastal resort — the rooms, the pool and the sea views waiting for you here.</p>
+<video controls preload="metadata" poster="https://picsum.photos/seed/hotel-video/800/450">
+  <source src="https://videos.pexels.com/video-files/4185333/4185333-hd_1920_1080_25fps.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+<p>Video: a luxury hotel resort filmed by Pexels.</p></div></div></section>
+
+<section id="reviews"><div class="wrap testi-wrap"><h2>What Guests Say</h2><div class="rule"></div><div style="margin-top:28px">
+<blockquote id="quoteText">"The most peaceful hotel we have ever stayed in. The sea-view suite at sunset is unforgettable."</blockquote>
+<p class="who" id="quoteWho">— AMINA R. · STAYED IN JUNE</p>
+<div class="dots"><button class="dot active" onclick="showReview(0,event)" aria-label="Review 1"></button><button class="dot" onclick="showReview(1,event)" aria-label="Review 2"></button><button class="dot" onclick="showReview(2,event)" aria-label="Review 3"></button></div>
+</div></div></section>
+
+<section id="blog"><div class="wrap">
+<div class="center"><h2>From The Journal</h2><div class="rule"></div><p class="sub">Stories and tips from the coast — new posts every month.</p></div><div class="blog-grid">
+<article class="post">
+<img src="https://picsum.photos/seed/hotel-blog-1/800/600" alt="The Best Time Of Year To Visit The Coast" loading="lazy">
+<div class="body"><div class="date">11 Dec 2026</div><h3>The Best Time Of Year To Visit The Coast</h3><p>Every season has its own magic — but one month beats all the others for quiet beaches and golden light.</p>
+<details><summary>Read more</summary><p>Late spring wins for us: warm days, empty beaches and the gardens in full flower. Summer is livelier, autumn is golden, and winter is for storm-watching from the spa. There is no bad month — only different kinds of perfect.</p></details></div>
+</article>
+<article class="post">
+<img src="https://picsum.photos/seed/hotel-blog-2/800/600" alt="5 Hidden Beaches Near SereneStay Worth The Walk" loading="lazy">
+<div class="body"><div class="date">29 Nov 2026</div><h3>5 Hidden Beaches Near SereneStay Worth The Walk</h3><p>Skip the crowded main beach — these five coves are a short walk away and feel like your own private shore.</p>
+<details><summary>Read more</summary><p>Our concierge marks them on a map for every guest: the rock pools at low tide, the cove with the best sunset, and the quiet stretch where you can walk for an hour without seeing a soul. Ask at reception and we will pack you a picnic.</p></details></div>
+</article>
+<article class="post">
+<img src="https://picsum.photos/seed/hotel-blog-3/800/600" alt="What To Pack For A Relaxing Spa Weekend" loading="lazy">
+<div class="body"><div class="date">16 Nov 2026</div><h3>What To Pack For A Relaxing Spa Weekend</h3><p>Less than you think. Here is the short list our regulars swear by.</p>
+<details><summary>Read more</summary><p>Swimwear, one good book, comfortable shoes for the coastal walk — and nothing else. We provide robes, towels, toiletries and slippers, so your bag stays light and your weekend stays slow.</p></details></div>
+</article>
+</div>
+</div></section>
+
+<section id="included"><div class="wrap">
+<div class="center"><h2>What's Included In Your Website</h2><div class="rule"></div><p class="sub">Every website we build comes with all of this included — and this demo page already shows it working.</p></div><div class="incl-grid">
+<div class="incl"><h3>Fully Responsive Design</h3><p>Looks perfect on phones, tablets and desktops — try resizing this page.</p></div>
+<div class="incl"><h3>Blog Integration</h3><p>A built-in blog with real posts — see the blog section on this page.</p></div>
+<div class="incl"><h3>Social Media Sharing</h3><p>One-tap share buttons for Facebook, X, WhatsApp and Instagram — try them below.</p></div>
+<div class="incl"><h3>Google Maps Integration</h3><p>An embedded map so customers can find the business — see it below.</p></div>
+<div class="incl"><h3>Custom Contact Form</h3><p>Book your stay with the form below — with an instant on-screen confirmation.</p></div>
+<div class="incl"><h3>Online Booking & E-Commerce</h3><p>Add breakfast, spa sessions and more to your stay below — a working demo of the online extras your own website can have.</p></div>
+<div class="incl"><h3>Free SEO</h3><p>Title, meta description and Open Graph tags are already set on this page, so Google and social media show it properly.</p></div>
+<div class="incl"><h3>Speed Optimization</h3><p>Lightweight code and optimised images, so pages load fast on any connection.</p></div>
+<div class="incl"><h3>User-Friendly Admin Panel</h3><p>Update text, photos and prices yourself from a simple dashboard — no coding needed.</p></div>
+<div class="incl"><h3>Theme Customization</h3><p>Colours, fonts and layout matched to your brand.</p></div>
+<div class="incl"><h3>24/7 Support</h3><p>Help whenever you need it, day or night.</p></div>
+<div class="incl"><h3>Newsletter & Opt-In</h3><p>A newsletter signup form is in the footer below — join the list for seasonal rates and offers.</p></div>
+<div class="incl"><h3>Aesthetic Professional Layout</h3><p>A modern, clean design that makes your business look its best.</p></div>
+</div>
+<p style="text-align:center;margin:28px 0 0;font-weight:700">Share this page:</p>
+<div class="share-row">
+<a class="share-btn share-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fruffy-web-studio.github.io%2Fruffy-web-studio-website%2Fdemo-wordpress-hotel.html" target="_blank" rel="noopener">Facebook</a>
+<a class="share-btn share-x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fruffy-web-studio.github.io%2Fruffy-web-studio-website%2Fdemo-wordpress-hotel.html&text=SereneStay%20Hotel%20%E2%80%94%20Boutique%20Luxury%20by%20the%20Coast" target="_blank" rel="noopener">X</a>
+<a class="share-btn share-wa" href="https://api.whatsapp.com/send?text=Check%20out%20this%20demo%20website%3A%20https%3A%2F%2Fruffy-web-studio.github.io%2Fruffy-web-studio-website%2Fdemo-wordpress-hotel.html" target="_blank" rel="noopener">WhatsApp</a>
+<a class="share-btn share-ig" href="https://www.instagram.com/ruffy_web_studio/" target="_blank" rel="noopener">Instagram</a>
+</div>
+<p style="text-align:center;color:MUTED;font-size:14px">The buttons above open each network's share dialog for this demo page. Instagram opens our studio profile, as Instagram has no web share dialog.</p>
+<div class="map-wrap">
+<h3 style="text-align:center;margin-bottom:12px">Find Us On The Map</h3>
+<iframe src="https://maps.google.com/maps?q=Brighton%20Beach%20UK&output=embed" loading="lazy" title="Map — Brighton Beach, UK — our stretch of the coast" referrerpolicy="no-referrer-when-downgrade"></iframe>
+<p style="text-align:center;color:MUTED;font-size:14px;margin-top:10px">Brighton Beach, UK — our stretch of the coast</p>
+</div>
+</div></section>
+
+<section id="book" style="background:#f3ede0"><div class="wrap center"><h2>Book Your Stay</h2><div class="rule"></div><p class="sub">Reserve in under a minute. No payment is taken now — pay at the hotel.</p></div>
+<div class="wrap"><div class="form-card"><form onsubmit="return submitBooking(event)">
+<div class="two"><div><label for="bname">Full name</label><input id="bname" required placeholder="Your name"></div><div><label for="bemail">Email</label><input id="bemail" type="email" required placeholder="you@example.com"></div></div>
+<div class="two"><div><label for="bIn">Check-in date</label><input type="date" id="bIn" required onchange="updateSummary()"></div><div><label for="bOut">Check-out date</label><input type="date" id="bOut" required onchange="updateSummary()"></div></div>
+<div class="two"><div><label for="bRoom">Room type</label><select id="bRoom" onchange="updateSummary()"><option value="120">Deluxe Room — $120/night</option><option value="220">Sea View Suite — $220/night</option><option value="190">Family Suite — $190/night</option><option value="95">Classic Room — $95/night</option><option value="380">Presidential Suite — $380/night</option></select></div><div><label for="bGuests">Guests</label><select id="bGuests"><option>1 Guest</option><option selected>2 Guests</option><option>3 Guests</option><option>4 Guests</option><option>5 Guests</option></select></div></div>
+<label for="bReq">Special requests (optional)</label><textarea id="bReq" rows="3" placeholder="e.g. Late check-in, cot for a baby, anniversary setup..."></textarea>
+<div class="summary" id="staySummary">Select your dates to see your stay summary and total.</div>
+<button class="btn" type="submit" style="margin-top:22px;width:100%">Confirm Booking Request</button>
+<div class="success" id="bookSuccess"></div></form></div></div></section>
+
+<footer><div class="wrap">
+  <div class="news-box">
+    <h3>Get Special Offers By Email</h3>
+    <p>Join our newsletter for seasonal rates, weekend deals and spa offers. One email a month, no spam.</p>
+    <form class="news-form" onsubmit="return subscribeNews(event)">
+      <input type="email" id="newsEmail" required placeholder="Your email address">
+      <button class="btn" type="submit">Subscribe</button>
+    </form>
+    <div class="success" id="newsSuccess" style="margin-top:14px"></div>
+  </div>
+  <div style="text-align:center"><p><b>SereneStay Hotel</b> — 12 Coral Bay Road, Coastal Town &nbsp;|&nbsp; stay@serenestay-demo.example &nbsp;|&nbsp; +1 (555) 030-4050</p>
+  <p class="foot-links"><a href="#rooms">Rooms</a><a href="#services">Our Services</a><a href="#amenities">Amenities</a><a href="#book">Book Now</a></p>
+  <p style="margin-top:14px">Built by Ruffy Web Studio — <a href="https://www.fiverr.com/ruffy_web_studi/build-a-fast-mobile-friendly-business-website" target="_blank" rel="noopener" style="color:#5eead4">Hire Me on Fiverr</a> &nbsp;·&nbsp; <a href="mailto:ruffy18121618@gmail.com" style="color:#5eead4">ruffy18121618@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/ruffy_web_studio" target="_blank" rel="noopener" style="color:#5eead4">@ruffy_web_studio</a> &nbsp;·&nbsp; <a href="https://wa.me/923053702871" target="_blank" rel="noopener" style="color:#5eead4">WhatsApp</a></p>
+  <p style="margin-top:8px"><a href="https://ruffy-web-studio.github.io/ruffy-web-studio-website/" target="_blank" rel="noopener" style="color:#5eead4">Demo Website By Ruffy Web Studio</a> — this is a sample design, not a real business. &nbsp;|&nbsp; © 2026 SereneStay Hotel (Demo). Room rates shown are illustrative.</p></div>
+</div></footer>
+
+<a class="wa-float" href="https://wa.me/923053702871?text=Hello%2C%20I%20saw%20the%20SereneStay%20Hotel%20demo%20website%20and%20I%20want%20a%20website%20for%20my%20business" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+
+<script>
+var reviews=[
+{ text:'"The most peaceful hotel we have ever stayed in. The sea-view suite at sunset is unforgettable."', who:'— AMINA R. · STAYED IN JUNE'},
+{ text:'"Spotless rooms, wonderful food, and staff who remembered our names. We will be back every year."', who:'— JAMES & LUCY T. · STAYED IN AUGUST'},
+{ text:'"Booked for a family weekend and the kids did not want to leave. The garden family room was perfect."', who:'— OMAR S. · FAMILY OF FOUR'}
+];
+function subscribeNews(e){
+  e.preventDefault();
+  var box=document.getElementById('newsSuccess');
+  box.style.display='block';
+  box.textContent='Thank you! '+document.getElementById('newsEmail').value+' has been added to our newsletter. Watch your inbox for our next special offer.';
+  e.target.reset(); return false;
+}
+function filterRooms(cat,ev){
+  document.querySelectorAll('.filter').forEach(function(b){b.classList.remove('active')});
+  ev.target.classList.add('active');
+  document.querySelectorAll('.room').forEach(function(r){ r.style.display=(cat==='all'||r.dataset.cat===cat)?'':'none'; });
+}
+function showReview(i,ev){
+  document.getElementById('quoteText').textContent=reviews[i].text;
+  document.getElementById('quoteWho').textContent=reviews[i].who;
+  document.querySelectorAll('.dot').forEach(function(d){d.classList.remove('active')});
+  ev.target.classList.add('active');
+}
+function nightsBetween(a,b){
+  if(!a||!b) return 0;
+  var d=Math.round((new Date(b)-new Date(a))/86400000);
+  return d>0?d:0;
+}
+function updateSummary(){
+  var inn=document.getElementById('bIn').value, out=document.getElementById('bOut').value;
+  var rate=parseFloat(document.getElementById('bRoom').value)||0;
+  var box=document.getElementById('staySummary');
+  var n=nightsBetween(inn,out);
+  if(!inn||!out){ box.textContent='Select your dates to see your stay summary and total.'; return; }
+  if(n===0){ box.textContent='Check-out must be after check-in. Please choose a later date.'; return; }
+  box.innerHTML='<b>'+n+' night'+(n>1?'s':'')+'</b> · '+document.getElementById('bRoom').selectedOptions[0].text.split(' — ')[0]+' · Estimated total: <b>$'+(n*rate).toLocaleString()+'</b> (breakfast included)';
+}
+function quickBook(e){
+  e.preventDefault();
+  var inn=document.getElementById('qIn').value, out=document.getElementById('qOut').value;
+  var n=nightsBetween(inn,out);
+  var msg=document.getElementById('quickMsg');
+  if(!inn||!out){ msg.textContent='Please choose both dates first.'; return false; }
+  if(n===0){ msg.textContent='Check-out must be after check-in.'; return false; }
+  msg.textContent='Good news — '+document.getElementById('qRoom').value+' is available for '+n+' night'+(n>1?'s':'')+' for '+document.getElementById('qGuests').value+'. Scroll down to complete your booking.';
+  document.getElementById('bIn').value=inn; document.getElementById('bOut').value=out; updateSummary();
+  return false;
+}
+function submitBooking(e){
+  e.preventDefault();
+  var inn=document.getElementById('bIn').value, out=document.getElementById('bOut').value;
+  var n=nightsBetween(inn,out);
+  if(n===0){ alert('Check-out must be after check-in.'); return false; }
+  var name=document.getElementById('bname').value;
+  var box=document.getElementById('bookSuccess');
+  box.style.display='block';
+  box.textContent='Thank you, '+name+'! Your booking request for '+n+' night'+(n>1?'s':'')+' ('+inn+' to '+out+') has been received. A confirmation email will be sent shortly. No payment is due now.';
+  e.target.reset(); document.getElementById('staySummary').textContent='Select your dates to see your stay summary and total.';
+  return false;
+}
+var cartCount=0,cartTotal=0;function addToCart(price,btn){cartCount++;cartTotal+=price;document.getElementById('cartCount').textContent=cartCount;document.getElementById('cartTotal').textContent='$'+cartTotal;btn.textContent='Added ✓';btn.disabled=true;}
+</script>
+</body>
+</html>
